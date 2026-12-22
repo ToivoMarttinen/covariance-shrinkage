@@ -1,0 +1,39 @@
+# Only allow the source tree, configuration and documentation in this study.
+# This keeps private inputs, results, archives, IDE files and virtual environments local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/run_study.py
+!/config/
+!/scripts/
+!/tests/
+!/thesis_analysis/
+/config/*
+!/config/analysis_baseline.json
+/scripts/*
+!/scripts/*.py
+/tests/*
+!/tests/*.py
+/thesis_analysis/*
+!/thesis_analysis/*.py
+
+# Keep these exclusions even if more paths are allowed in future.
+data/
+.env*
+.pgpass
+pgpass.conf
+*.pem
+*.key
+*.csv*
+*.parquet
+*.zip
+*.gz
+*.pdf
+*.log
+__pycache__/
+*.py[cod]
+.venv*/
+.idea/
+.vscode/
